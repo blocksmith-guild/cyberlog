@@ -1,0 +1,6 @@
+_site/
+.jekyll-cache/
+.sass-cache/
+*~*
+# unpublished drafts: the repo is public
+_pending

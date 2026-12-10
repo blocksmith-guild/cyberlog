@@ -1,0 +1,13 @@
+---
+layout: default
+---
+<article class="post">
+  <figure class="hero"><img src="{{ '/assets/heroes/' | append: page.slug | append: '.jpg' | relative_url }}" alt="" width="1200" height="630"></figure>
+  <div class="wrap narrow">
+    <p class="meta">{% if page.tags.size > 0 %}<span class="kicker">{{ page.tags.first | replace: '-', ' ' }}</span> · {% endif %}<time datetime="{{ page.date | date_to_xmlschema }}">{{ page.date | date: '%-d %b %Y' }}</time></p>
+    <h1>{{ page.title | escape }}</h1>
+    {% if page.description %}<p class="lede">{{ page.description }}</p>{% endif %}
+    <div class="body">{{ content }}</div>
+    <p class="back"><a href="{{ '/' | relative_url }}">← All posts</a></p>
+  </div>
+</article>

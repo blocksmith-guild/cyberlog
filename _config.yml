@@ -1,0 +1,14 @@
+# GitHub Pages site that hosts the central BlockSmith blog feed.
+# Served at https://blog.digitalsmith.ch (custom domain, see CNAME).
+title: BlockSmith blog
+description: Authentication for the age of autonomous attacks. Humans get access. Bots get friction.
+url: "https://blog.digitalsmith.ch"
+baseurl: ""
+permalink: /posts/:year/:month/:day/:title/
+timezone: Europe/Zurich
+exclude:
+  - README.md
+  - build.sh
+  - scripts/
+  - _pending
+  - "*~*"

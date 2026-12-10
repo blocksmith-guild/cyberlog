@@ -1,0 +1,20 @@
+---
+layout: default
+---
+<section class="intro"><div class="wrap">
+  <p class="kicker">BlockSmith cyberlog</p>
+  <h1>Authentication for the age of <em>autonomous attacks.</em></h1>
+  <p class="lede">Field notes on authentication, AI-driven attacks and the infrastructure we all depend on. Humans get access. Bots get friction. Subscribe with the <a href="{{ '/feed.xml' | relative_url }}">RSS feed</a>.</p>
+</div></section>
+<section class="wrap list">
+{% for post in site.posts %}
+  <a class="card" href="{{ post.url | relative_url }}">
+    <img src="{{ '/assets/heroes/' | append: post.slug | append: '.jpg' | relative_url }}" alt="" width="1200" height="630" loading="lazy">
+    <div>
+      <p class="meta">{% if post.tags.size > 0 %}<span class="kicker">{{ post.tags.first | replace: '-', ' ' }}</span> · {% endif %}<time datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%-d %b %Y' }}</time></p>
+      <h2>{{ post.title | escape }}</h2>
+      <p>{{ post.description | default: post.excerpt | strip_html | truncate: 200 }}</p>
+    </div>
+  </a>
+{% endfor %}
+</section>
