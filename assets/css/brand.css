@@ -33,4 +33,9 @@ h1 em{font-style:normal;color:var(--red)}
 .back{margin-top:48px}
 .foot{border-top:1px solid var(--line);color:var(--dim);font-size:14px}
 .foot .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;padding-top:24px;padding-bottom:24px}
+.social{display:inline-flex;align-items:center;gap:10px}
+.social a[aria-label]{display:inline-flex;width:36px;height:36px;align-items:center;justify-content:center;border:1px solid var(--line);border-radius:6px;color:var(--dim)}
+.social a[aria-label]:hover{color:var(--cyan);border-color:var(--cyan)}
+.social svg{width:18px;height:18px;fill:currentColor}
+.social a:last-child{margin-left:8px}
 @media (max-width:760px){.card{grid-template-columns:1fr}.card div{padding:0 20px 22px}.top nav a:first-child{display:none}}

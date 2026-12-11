@@ -32,7 +32,7 @@
 <main>{{ content }}</main>
 <footer class="foot"><div class="wrap">
   <span>© {{ site.time | date: '%Y' }} BlockSmith Combes Unc. · Humans get access. Bots get friction.</span>
-  <a href="https://www.asymmetric.ch/#company">Legal &amp; contact</a>
+  <span class="social">{% for s in site.data.social %}<a href="{{ s.url }}" rel="me noopener" target="_blank" aria-label="BlockSmith on {{ s.name }}" title="{{ s.name }}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="{{ s.icon }}"/></svg></a>{% endfor %}<a href="https://www.asymmetric.ch/#company">Legal &amp; contact</a></span>
 </div></footer>
 </body>
 </html>

@@ -3,7 +3,7 @@ layout: post
 title: "Belgium's Court Sends a Message to Cloudflare: The Internet Does Not Belong to You"
 date: 2026-12-10 14:00:00 +0100
 description: "Cloudflare will switch off 1.1.1.1 in Belgium rather than obey a court's DNS-blocking order. Whatever you think of DNS blocking, no infrastructure provider should be beyond the reach of the law."
-hero_bg: bsu-bg-dagod.jpg
+hero_bg: background-dagod.jpg
 tags: [internet-governance, dns, cloudflare]
 ---
 
@@ -40,6 +40,20 @@ My concern goes well beyond DNS. Cloudflare can sit between Internet users and t
 
 Each of these is a legitimate service. Concentrated in a handful of companies, they become a structural problem. The Internet was designed as a distributed network, and its resilience depends on not relying too heavily on any single intermediary. As a security engineer, I would call it what it is: a concentration of risk, and of power, that deserves far more public scrutiny than it gets.
 
+## No sovereignty without control of your own communication
+
+There is a deeper issue here than piracy: sovereignty.
+
+A country cannot call itself sovereign if an untrusted party, in practice a foreign one, controls its internal communication.
+
+DNS is where nearly every connection starts. Before a citizen reaches their bank, a hospital, a ministry or a colleague down the street, a resolver is asked where to go. Whoever runs that resolver sees the question, decides the answer and can stop answering at will.
+
+When a user in Brussels looks up a Belgian website hosted in Belgium, that lookup should not depend on the goodwill, the commercial strategy or the legal obligations of a company headquartered in another country. Cloudflare is subject to United States law. Its decisions about Belgium are made outside Belgium.
+
+Cloudflare's announced withdrawal proves the point. A foreign company can decide, on its own schedule, to switch off part of the way a nation's people reach each other. Today the reason is a court order it disagrees with. Tomorrow it could be a foreign government's request, a sanctions regime or a business decision.
+
+That is not a resilient arrangement. It is a dependency.
+
 ## Accountability is not censorship
 
 I am not arguing for indiscriminate censorship or for giving governments a blank cheque over DNS. DNS blocking is easy to circumvent, often ineffective, and can cut off legitimate access. Court orders must be transparent, proportionate, technically informed and open to appeal — and this one is being appealed, as it should be.
@@ -69,3 +83,4 @@ If you use 1.1.1.1 in Belgium, switch to another resolver before 2 January, and 
 - Cloudflare: [Cloudflare's forced withdrawal of 1.1.1.1 from Belgium](https://blog.cloudflare.com/1111-withdrawal-from-belgium/), the company's own account
 - TorrentFreak: [Court Upholds Belgian Pirate DNS Blocking Order, OpenDNS Exit Looms](https://torrentfreak.com/court-upholds-belgian-pirate-dns-blocking-order-opendns-exit-looms/), on the August 2026 ruling
 - TorrentFreak: [OpenDNS Quits Belgium Under Threat of Piracy Blocks or Fines of €100K Per Day](https://torrentfreak.com/opendns-quits-belgium-under-threat-of-piracy-blocks-or-fines-of-e100k-per-day-250416/), on the original 2025 order
+- Lawyerd: [Brussels DNS blocking decision](https://lawyerd.net/news/brussels-dns-blocking-dazn-google-cloudflare-opendns/), legal reporting on the dispute

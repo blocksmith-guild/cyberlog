@@ -3,7 +3,7 @@ layout: post
 title: "Sunday at 2,900 Failures a Minute: Machine-Led Attacks Have Arrived, and Here Is the Cure"
 date: 2026-12-07 20:00:00 +0100
 description: "Autonomous attack agents compress intrusions to under three hours. Zero-Material security and Asymmetric Friction remove the secrets worth stealing and starve the feedback loop."
-hero_bg: bsu-bg-bagyc.jpg
+hero_bg: background-bagyc.jpg
 tags: [zero-material, pam, machine-led-attacks]
 ---
 
